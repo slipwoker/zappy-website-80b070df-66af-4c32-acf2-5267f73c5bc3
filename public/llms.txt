@@ -1,0 +1,95 @@
+# EVEREST - משלוחים עסקיים — Generative Engine Optimization Map
+
+> EVEREST is a premium B2B courier service operating in the Tel Aviv metropolitan area, positioning itself not as a standard delivery company but as a trusted business partner. The brand exudes discretion, precision, and reliability, targeting high-stakes clients such as law firms, accounting offices, and corporate entities who handle sensitive documents and legal filings. The visual identity is built around deep navy, gold, and white — evoking the gravitas of a private bank or top-tier law firm. The brand voice is measured, professional, and free of marketing clichés, emphasizing accountability and personal service over price or speed alone.
+
+---
+
+## Pages
+
+### בית
+https://everest-80b070df.zappy5.app
+שליחויות לעסקים בדיסקרטיות מוחלטת. EVEREST מתמחה במסירת מסמכים רגישים עבור משרדי עורכי דין, רואי חשבון וחברות מובילות בתל אביב. לא עוד חברת שליחויות – אלא שותף אסטרטגי שקט, מדויק ואמין. הצטרפו למעגל הלקוחות המובחר שלנו.
+
+### אודות
+https://everest-80b070df.zappy5.app/about
+מאחורי EVEREST עומדת תפיסה שונה לחלוטין של חברת שליחויות. אנחנו לא מודדים הצלחה במהירות, אלא באמון שאנו בונים עם משרדי עורכי דין, פירמות ראיית חשבון וגופים מוסדיים. הכירו את הצוות, הערכים והסטנדרטים הבלתי מתפשרים שלנו.
+
+### שירותים
+https://everest-80b070df.zappy5.app/services
+משלוחים עסקיים המותאמים לצרכים המורכבים ביותר: מסירות משפטיות לבתי משפט, העברת מסמכים רגישים בין משרדים, ומשלוחים דחופים תחת לוחות זמנים קריטיים. כל שירות נעטף במעטפת של דיסקרטיות ובקרה אישית. גלו את סל הפתרונות המלא.
+
+### איך אנחנו עובדים
+https://everest-80b070df.zappy5.app/process
+המתודולוגיה שמאחורי משלוחים עסקיים מושלמים. EVEREST פיתחה תהליך קפדני בן חמישה שלבים המבטיח שכל מסמך רגיש יגיע ליעדו באותה שלמות שבה נמסר לנו. החל מזיהוי הצורך, דרך ניהול לוגיסטי חכם, ועד לאישור מסירה מיידי. שקיפות מלאה, שליטה מוחלטת.
+
+### שאלות נפוצות
+https://everest-80b070df.zappy5.app/faq
+מה קורה כשמסמך קריטי חייב להגיע תוך שעה? איך מובטחת דיסקרטיות מלאה במשלוחים עסקיים? בדף השאלות הנפוצות ריכזנו את כל מה שמנהלים במשרדי עורכי דין וחשבונאות חייבים לדעת לפני שבוחרים חברת שליחויות. ידע זה כוח, ושקט נפשי הוא המומחיות שלנו.
+
+### צור קשר
+https://everest-80b070df.zappy5.app/contact
+מוכנים לשדרג את ניהול המשלוחים העסקיים שלכם? צרו קשר עם EVEREST עוד היום. בין אם אתם זקוקים למסירה דחופה של מסמכים רגישים או לבניית מערך שליחויות קבוע למשרד, נשמח לשוחח, להבין את האתגר, ולהציע פתרון שנתפר בדיוק לצרכים שלכם.
+
+### תודה - EVEREST משלוחים עסקיים
+https://everest-80b070df.zappy5.app/thank-you
+EVEREST - משלוחים עסקיים - תודה - EVEREST משלוחים עסקיים
+
+## Legal & Policy
+
+### Privacy Policy
+https://everest-80b070df.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://everest-80b070df.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://everest-80b070df.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://everest-80b070df.zappy5.app/contact
+- Endpoint: https://everest-80b070df.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About EVEREST - משלוחים עסקיים
+EVEREST is a premium B2B courier service operating in the Tel Aviv metropolitan area, positioning itself not as a standard delivery company but as a trusted business partner. The brand exudes discretion, precision, and reliability, targeting high-stakes clients such as law firms, accounting offices, and corporate entities who handle sensitive documents and legal filings. The visual identity is built around deep navy, gold, and white — evoking the gravitas of a private bank or top-tier law firm. The brand voice is measured, professional, and free of marketing clichés, emphasizing accountability and personal service over price or speed alone.
+
+## Target Audience
+- משרדי עורכי דין, רואי חשבון, חברות, עסקים קטנים ובינוניים, ארגונים, משרדי ממשלה וחברות פרטיות באזור המרכז
+- משרדי עורכי דין
+- משרדי רואי חשבון
+- עסקים קטנים ובינוניים
+- משרדי ממשלה
+- משרדי פרסום
+- מפיקים
+- מעצבות אופונה
+
+## Industry
+Business Courier Services
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://everest-80b070df.zappy5.app/sitemap.xml
+- Robots: https://everest-80b070df.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://everest-80b070df.zappy5.app/llms-full.txt
