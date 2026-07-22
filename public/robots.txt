@@ -50,4 +50,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://everest-80b070df.zappy5.app/sitemap.xml
+Sitemap: https://example.com/sitemap.xml
